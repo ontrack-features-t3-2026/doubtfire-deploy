@@ -1,9 +1,11 @@
 [submodule "doubtfire-web"]
 	path = doubtfire-web
-	url = https://github.com/doubtfire-lms/doubtfire-web.git
+	url = https://github.com/ontrack-features-t3-2026/doubtfire-web.git
+	branch = 11.1.x
 [submodule "doubtfire-api"]
 	path = doubtfire-api
-	url = https://github.com/doubtfire-lms/doubtfire-api.git
+	url = https://github.com/ontrack-features-t3-2026/doubtfire-api.git
+	branch = 11.1.x
 [submodule "doubtfire-overseer"]
 	path = doubtfire-overseer
 	url = https://github.com/doubtfire-lms/doubtfire-overseer.git
